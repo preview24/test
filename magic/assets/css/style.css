@@ -1,0 +1,1257 @@
+
+/*Common CSS*/
+*+html {
+  margin:0px;
+  padding:0px;
+}
+body, div, dl, dt, dd, ul, ol, li, h1, h2, h3, h4, h5, h6, pre, code, form, fieldset, legend, input, textarea, p, blockquote, th, td, header, footer, section, nav {
+  margin: 0;
+  padding: 0;
+}
+h1, h2, h3, h4, h5, h6 {
+  font-weight:bold;
+  margin:0px;
+  padding:0px;
+}
+img {
+  border:0px;
+  outline:none;
+  max-width: 100%;
+}
+p {
+  margin:0px;
+  text-align: left;
+}
+ul li, ol li {
+  margin:0px;
+  padding:0px;
+  list-style:none;
+}
+html {
+  color: #222;
+  font-size: 1em;
+  line-height: 1.4;
+}
+::-moz-selection {
+  background: #b3d4fc;
+  text-shadow: none;
+}
+::selection {
+  background: #b3d4fc;
+  text-shadow: none;
+}
+hr {
+  display: block;
+  height: 1px;
+  border: 0;
+  border-top: 1px solid #000;
+  margin: 1em 0;
+  padding: 0;
+}
+audio,
+canvas,
+iframe,
+img,
+svg,
+video {
+  vertical-align: middle;
+}
+fieldset {
+  border: 0;
+  margin: 0;
+  padding: 0;
+}
+textarea {
+  resize: vertical;
+}
+.text-center p{
+  text-align: center;
+}
+.browserupgrade {
+  margin: 0.2em 0;
+  background: #ccc;
+  color: #000;
+  padding: 0.2em 0;
+}
+.hidden {
+  display: none !important;
+}
+.sr-only {
+  border: 0;
+  clip: rect(0, 0, 0, 0);
+  height: 1px;
+  margin: -1px;
+  overflow: hidden;
+  padding: 0;
+  position: absolute;
+  white-space: nowrap;
+  width: 1px;
+  /* 1 */
+}
+.sr-only.focusable:active,
+.sr-only.focusable:focus {
+  clip: auto;
+  height: auto;
+  margin: 0;
+  overflow: visible;
+  position: static;
+  white-space: inherit;
+  width: auto;
+}
+.invisible {
+  visibility: hidden;
+}
+.clearfix:before,
+.clearfix:after {
+  content: " ";
+  /* 1 */
+  display: table;
+  /* 2 */
+}
+
+.clearfix:after {
+  clear: both;
+}
+@media only screen and (min-width: 35em) {
+  /* Style adjustments for viewports that meet the condition */
+}
+
+@media print,
+  (-webkit-min-device-pixel-ratio: 1.25),
+  (min-resolution: 1.25dppx),
+  (min-resolution: 120dpi) {
+  /* Style adjustments for high resolution devices */
+}
+@media print {
+  *,
+  *:before,
+  *:after {
+    background: transparent !important;
+    color: #000 !important;
+    /* Black prints faster */
+    box-shadow: none !important;
+    text-shadow: none !important;
+  }
+  a, a:visited, a:hover, a:active {
+    text-decoration: none;
+  }
+  a[href]:after {
+    content: " (" attr(href) ")";
+  }
+  abbr[title]:after {
+    content: " (" attr(title) ")";
+  }
+  a[href^="#"]:after,
+  a[href^="javascript:"]:after {
+    content: "";
+  }
+  pre {
+    white-space: pre-wrap !important;
+  }
+  pre,
+  blockquote {
+    border: 1px solid #999;
+    page-break-inside: avoid;
+  }
+  thead {
+    display: table-header-group;
+  }
+  tr,
+  img {
+    page-break-inside: avoid;
+  }
+  p,
+  h2,
+  h3 {
+    orphans: 3;
+    widows: 3;
+  }
+  h2,
+  h3 {
+    page-break-after: avoid;
+  }
+}
+ul{
+    padding: 0;
+    margin: 0;
+}
+li{
+    list-style: none;
+}
+button:focus-within, button:focus, button:active, a:hover, a:active, a:focus, select:hover, select:active, select:focus, option:hover, option:active, option:focus {
+  text-decoration: none;
+  outline: 0;
+}
+ul{padding: 0; margin: 0;}
+a{text-decoration: none; color: inherit;}
+a:hover{color: inherit;}
+b, strong {
+  font-weight: bold;
+}
+
+
+.yt{
+  font-family: 'Montserrat', sans-serif;
+}
+
+/*Main CSS*/
+body {
+  width: 100%;
+  max-width: 100%;
+  overflow-x: hidden;
+  font-family: 'Open Sans', sans-serif;
+  color: #103441;
+  font-size: 18px;
+  background-color: #ffffff;
+  position: relative;
+}
+img{
+  max-width: 100%;
+  height: auto;
+}
+ol{
+  padding-left: 18px; 
+  margin-bottom: 25px;
+}
+section, footer{
+  padding: 30px 0;
+  max-width: 1920px;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+
+
+
+
+
+
+
+
+
+/*Header CSS*/
+.header {
+  background-color: transparent;
+  padding: 10px 0;
+  transition: 0.5s;
+  z-index: 5;
+}
+.header.sticky {
+  transition: 0.5s;
+  background-color: rgba(255, 255, 255, 0.9);
+  box-shadow: 0px 3px 30px rgba(121, 121, 121, 0.37);
+  position: fixed;
+  width: 100%;
+  left: 0;
+}
+/*For fixed header always
+header.header {
+  position: fixed;
+  width: 100%;
+  left: 0;
+  right: 0;
+  top: 0;
+}
+.navbar-expand-lg .navbar-nav .nav-link {
+  font-weight: 700;
+  text-shadow: 0px 2px 10px #fff;
+}*/
+.logo{}
+.logo a{}
+.logo a img {
+  max-width: 70px;
+  transition: 0.5s;
+}
+.header.sticky .logo a img{
+  max-width: 40px;
+}
+.navbar-expand-lg .navbar-nav .nav-link {
+  color: #103441;
+  font-weight: 500;
+  font-size: 15px;
+  padding-left: 15px;
+  padding-right: 15px;
+  position: relative;
+  transition: 0.2s;
+}
+.navbar-expand-lg .navbar-nav .nav-link:hover{
+  color: #000;
+}
+.main-menu{}
+.header.sticky .navbar-expand-lg {
+  padding: 0;
+}
+.navbar-nav .nav-link.active, .navbar-nav .show > .nav-link {
+  color: #000;
+}
+.navbar-expand-lg .navbar-nav .nav-link::after {
+  content: "";
+  position: absolute;
+  width: calc(100% - 30px);
+  height: 1px;
+  bottom: 0px;
+  left: 15px;
+  transition: 0.3s;
+  background-color: #103441;
+  transform: scale(0);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  right: 0;
+}
+.navbar-expand-lg .navbar-nav .nav-link:hover:after{
+  transform: scale(1);
+}
+
+
+
+
+
+
+
+
+
+
+
+/*Banner CSS*/
+.banner {
+  background-image: url(../images/banner.jpg);
+  background-repeat: no-repeat;
+  background-position: center;
+  background-size: cover;
+  height: 1px;
+  min-height: 500px;
+}
+.banner-main{}
+.banner-top {
+  display: flex;
+  justify-content: center;
+  position: relative;
+}
+.banner-top img.magic-logo {
+  max-width: 100px;
+  padding-top: 20px;
+  padding-bottom: 15px;
+  position: relative;
+  z-index: 2;
+  margin-right: 10px;
+}
+.banner-top img.banner-top-tringle{
+  position: absolute;
+  top: 0;
+  width: 100%;
+  height: 100%;
+}
+.banner-desc{}
+.banner-desc h1 {
+  font-size: 58px;
+  text-align: right;
+  max-width: 60%;
+  margin-left: auto;
+  padding: 46px 0 30px;
+  line-height: 70px;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+/*Single Family Home Turns CSS*/
+.services.top-shadow {
+  padding-top: 0;
+}
+.section-top{}
+.services .section-top{}
+.services-desc{
+  position: relative;
+}
+.services-desc.mtMinus{
+  margin-top: -30px;
+}
+.section-heading {
+  color: #103441;
+  text-align: center;
+  font-weight: 700;
+  font-size: 35px;
+  max-width: 470px;
+  margin: 0 auto 15px;
+}
+.sub-heading {
+  max-width: 600px;
+  text-align: center;
+  margin: 0 auto;
+  font-size: 20px;
+  padding-bottom: 40px;
+}
+.curved-img-block1{
+  position: relative;
+}
+.one-point-contact {
+  max-width: 70%;
+  margin: 0 auto;
+}
+.one-point-contact ul{
+  grid-template-columns: auto auto;
+}
+.one-point-contact li {
+  font-size: 20px;
+  padding-left: 50px;
+  background-image: url(../images/tick.svg);
+  background-repeat: no-repeat;
+  background-size: contain;
+  background-position: left center;
+  margin-bottom: 25px;
+}
+.one-point-contact li:nth-child(2n){
+  margin-left: 60px;
+}
+.top-shadow{
+  position: relative;
+}
+.top-shadow::after {
+  content: "";
+  position: absolute;
+  width: 100%;
+  height: 30px;
+  top: 0;
+  z-index: 1;
+  background-image: url(../images/top-shadow.png);
+  background-repeat: no-repeat;
+  background-position: center;
+  background-size: cover;
+}
+
+
+
+
+
+
+
+
+
+
+/*99-point inspections for 100% satisfaction CSS*/
+.point-inspections {
+  background-color: #f7f8f7;
+  padding:0 0 50px 0;
+}
+.actions {
+  max-width: 65%;
+  margin: 50px auto 10px;
+}
+.actions .btn1 {
+  width: 90%;
+  display: block;
+  text-align: center;
+}
+.point-inspections-desc {
+  max-width: 65%;
+  text-align: center;
+  margin-left: auto;
+  margin-right: auto;
+  font-size: 20px;
+  margin-top: 30px;
+}
+.bg-tringle {
+  position: relative;
+  background-position: center;
+  padding: 31px 0;
+  margin: 0 auto;
+  background-size: 100%;
+  background-repeat: no-repeat;
+  min-height: 220px;
+  overflow: hidden;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+.bg-tringle img.bg-img {
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  width: 100%;
+}
+.point-inspections .bg-tringle img.bg-img {
+  height: 100%;
+}
+.bg-tringle-desc {
+  z-index: 3;
+  position: relative;
+  padding-bottom: 10px;
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+}
+img.tick {
+  max-width: 50px;
+  margin: 0 auto 10px;
+  display: block;
+}
+.bg-logo {
+  position: absolute;
+  width: 180px;
+  height: auto;
+  bottom: 19px;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+/*Testimonials CSS*/
+.carousel {
+  padding-bottom: 50px;
+}
+.testimonials .bg-tringle img.bg-img{
+  top: 0;
+}
+.testimonials-desc {
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  margin: 25px auto;
+}
+.testimonials-desc img {
+  max-width: 75px;
+  border-radius: 50%;
+  margin: 0 auto;
+  display: block;
+}
+p.testimonials-text {
+  font-size: 20px;
+  text-align: center;
+  margin: 10px auto;
+  height: 200px;
+}
+@media (min-width: 1400px){
+p.testimonials-text {
+  height: 160px;
+}
+}
+p.name{
+  font-weight: 600;
+}
+p.position {
+  font-style: italic;
+}
+.carousel-control-next-icon, .carousel-control-prev-icon {
+  width: 4rem;
+  height: 4rem;
+}
+.carousel-indicators [data-bs-target] {
+  width: 12px;
+  height: 12px;
+  background-color: #103441;
+  border: 3px solid #103441;
+  border-radius: 50%;
+  opacity: 1;
+  background-clip: unset;
+  transition: all .6s ease;
+  margin: 0 10px;
+}
+.carousel-indicators .active{
+  background-color: #fff;
+  border: 3px solid #359096;
+}
+.carousel-control-next, .carousel-control-prev {
+  opacity: 1;
+}
+.carousel-inner {
+  width: 60%;
+  margin: 0 auto;
+}
+.carousel-item {
+  transition-duration: 250ms;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+/*Contact Us CSS*/
+.contact {
+  background-color: #dcded8;
+  padding: 40px 0 35px;
+  color: #fff;
+}
+.contact form {
+  max-width: 60%;
+  margin: 20px auto 0;
+}
+.form-control{
+  border-radius: 0;
+}
+label{}
+.btn1 {
+  background-color: #359096;
+  color: #fff;
+  border: 1px solid transparent;
+  padding: 8px 20px;
+  font-size: 20px;
+  font-weight: 700;
+  text-transform: uppercase;
+  box-shadow: 0px 10px 12px rgba(66, 66, 66, 0.27);
+  transition: 0.3s;
+  max-width: 250px;
+  text-align: center;
+}
+.btn1:hover{
+  background-color: #fff;
+  color: #359096;
+  border: 1px solid #359096;
+}
+.form-control:focus {
+  color: #103441;
+  background-color: #fff;
+  border-color: #103441;
+  outline: 0;
+  box-shadow: 0 5px 10px rgba(53, 53, 53, 0.13);
+}
+
+.form-control::placeholder { 
+  color: #103441;
+  opacity: 0.3;
+}
+.contact label {
+  color: #103441;
+}
+.form-check-input:checked {
+  background-color: #359096;
+  border-color: #359096;
+}
+
+
+
+
+
+
+
+
+
+
+/*Footer CSS*/
+.footer {
+  background-color: #103441;
+  color: #fff;
+  padding: 50px 0 15px;
+}
+.footer-logo img {
+  max-width: 95px;
+}
+.footer-logo img{}
+.call-us{}
+.call-us a{}
+.call-us p {
+  font-size: 12px;
+}
+.call-us h3{}
+.social-links{}
+.social-links ul{}
+.social-links ul li{}
+.social-links ul li a {
+  padding: 0 12px;
+}
+.social-links ul li a i {
+  width: 30px;
+  height: 30px;
+}
+
+
+
+
+
+
+
+/*Font & Icons  CSS*/
+.fa {
+  width: 100%;
+  height: 100%;
+  display: inline-block;
+  min-width: 20px;
+  min-height: 20px;
+  background-position: center;
+  background-repeat: no-repeat;
+  background-size: contain;
+  line-height: 0;
+  padding: 0;
+  margin: 2px 0 0 0;
+}
+.fa-facebook{
+background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' height='1em' viewBox='0 0 320 512'%3E%3C!--! Font Awesome Free 6.4.2 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license (Commercial License) Copyright 2023 Fonticons, Inc. --%3E%3Cstyle%3Esvg%7Bfill:%23093540%7D%3C/style%3E%3Cpath d='M279.14 288l14.22-92.66h-88.91v-60.13c0-25.35 12.42-50.06 52.24-50.06h40.42V6.26S260.43 0 225.36 0c-73.22 0-121.08 44.38-121.08 124.72v70.62H22.89V288h81.39v224h100.17V288z'/%3E%3C/svg%3E");
+}
+.fa-facebook.white{
+background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' height='1em' viewBox='0 0 320 512'%3E%3C!--! Font Awesome Free 6.4.2 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license (Commercial License) Copyright 2023 Fonticons, Inc. --%3E%3Cstyle%3Esvg%7Bfill:%23fff%7D%3C/style%3E%3Cpath d='M279.14 288l14.22-92.66h-88.91v-60.13c0-25.35 12.42-50.06 52.24-50.06h40.42V6.26S260.43 0 225.36 0c-73.22 0-121.08 44.38-121.08 124.72v70.62H22.89V288h81.39v224h100.17V288z'/%3E%3C/svg%3E");
+}
+.fa-facebook.white:hover{
+background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' height='1em' viewBox='0 0 320 512'%3E%3C!--! Font Awesome Free 6.4.2 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license (Commercial License) Copyright 2023 Fonticons, Inc. --%3E%3Cstyle%3Esvg%7Bfill:%23359096%7D%3C/style%3E%3Cpath d='M279.14 288l14.22-92.66h-88.91v-60.13c0-25.35 12.42-50.06 52.24-50.06h40.42V6.26S260.43 0 225.36 0c-73.22 0-121.08 44.38-121.08 124.72v70.62H22.89V288h81.39v224h100.17V288z'/%3E%3C/svg%3E");
+}
+.fa-instagram{
+background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' height='1em' viewBox='0 0 448 512'%3E%3C!--! Font Awesome Free 6.4.2 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license (Commercial License) Copyright 2023 Fonticons, Inc. --%3E%3Cstyle%3Esvg%7Bfill:%23093540%7D%3C/style%3E%3Cpath d='M224.1 141c-63.6 0-114.9 51.3-114.9 114.9s51.3 114.9 114.9 114.9S339 319.5 339 255.9 287.7 141 224.1 141zm0 189.6c-41.1 0-74.7-33.5-74.7-74.7s33.5-74.7 74.7-74.7 74.7 33.5 74.7 74.7-33.6 74.7-74.7 74.7zm146.4-194.3c0 14.9-12 26.8-26.8 26.8-14.9 0-26.8-12-26.8-26.8s12-26.8 26.8-26.8 26.8 12 26.8 26.8zm76.1 27.2c-1.7-35.9-9.9-67.7-36.2-93.9-26.2-26.2-58-34.4-93.9-36.2-37-2.1-147.9-2.1-184.9 0-35.8 1.7-67.6 9.9-93.9 36.1s-34.4 58-36.2 93.9c-2.1 37-2.1 147.9 0 184.9 1.7 35.9 9.9 67.7 36.2 93.9s58 34.4 93.9 36.2c37 2.1 147.9 2.1 184.9 0 35.9-1.7 67.7-9.9 93.9-36.2 26.2-26.2 34.4-58 36.2-93.9 2.1-37 2.1-147.8 0-184.8zM398.8 388c-7.8 19.6-22.9 34.7-42.6 42.6-29.5 11.7-99.5 9-132.1 9s-102.7 2.6-132.1-9c-19.6-7.8-34.7-22.9-42.6-42.6-11.7-29.5-9-99.5-9-132.1s-2.6-102.7 9-132.1c7.8-19.6 22.9-34.7 42.6-42.6 29.5-11.7 99.5-9 132.1-9s102.7-2.6 132.1 9c19.6 7.8 34.7 22.9 42.6 42.6 11.7 29.5 9 99.5 9 132.1s2.7 102.7-9 132.1z'/%3E%3C/svg%3E");
+}
+.fa-instagram.white{
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' height='1em' viewBox='0 0 448 512'%3E%3C!--! Font Awesome Free 6.4.2 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license (Commercial License) Copyright 2023 Fonticons, Inc. --%3E%3Cstyle%3Esvg%7Bfill:%23ffffff%7D%3C/style%3E%3Cpath d='M224.1 141c-63.6 0-114.9 51.3-114.9 114.9s51.3 114.9 114.9 114.9S339 319.5 339 255.9 287.7 141 224.1 141zm0 189.6c-41.1 0-74.7-33.5-74.7-74.7s33.5-74.7 74.7-74.7 74.7 33.5 74.7 74.7-33.6 74.7-74.7 74.7zm146.4-194.3c0 14.9-12 26.8-26.8 26.8-14.9 0-26.8-12-26.8-26.8s12-26.8 26.8-26.8 26.8 12 26.8 26.8zm76.1 27.2c-1.7-35.9-9.9-67.7-36.2-93.9-26.2-26.2-58-34.4-93.9-36.2-37-2.1-147.9-2.1-184.9 0-35.8 1.7-67.6 9.9-93.9 36.1s-34.4 58-36.2 93.9c-2.1 37-2.1 147.9 0 184.9 1.7 35.9 9.9 67.7 36.2 93.9s58 34.4 93.9 36.2c37 2.1 147.9 2.1 184.9 0 35.9-1.7 67.7-9.9 93.9-36.2 26.2-26.2 34.4-58 36.2-93.9 2.1-37 2.1-147.8 0-184.8zM398.8 388c-7.8 19.6-22.9 34.7-42.6 42.6-29.5 11.7-99.5 9-132.1 9s-102.7 2.6-132.1-9c-19.6-7.8-34.7-22.9-42.6-42.6-11.7-29.5-9-99.5-9-132.1s-2.6-102.7 9-132.1c7.8-19.6 22.9-34.7 42.6-42.6 29.5-11.7 99.5-9 132.1-9s102.7-2.6 132.1 9c19.6 7.8 34.7 22.9 42.6 42.6 11.7 29.5 9 99.5 9 132.1s2.7 102.7-9 132.1z'/%3E%3C/svg%3E");
+}
+.fa-instagram.white:hover{
+background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' height='1em' viewBox='0 0 448 512'%3E%3C!--! Font Awesome Free 6.4.2 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license (Commercial License) Copyright 2023 Fonticons, Inc. --%3E%3Cstyle%3Esvg%7Bfill:%23359096%7D%3C/style%3E%3Cpath d='M224.1 141c-63.6 0-114.9 51.3-114.9 114.9s51.3 114.9 114.9 114.9S339 319.5 339 255.9 287.7 141 224.1 141zm0 189.6c-41.1 0-74.7-33.5-74.7-74.7s33.5-74.7 74.7-74.7 74.7 33.5 74.7 74.7-33.6 74.7-74.7 74.7zm146.4-194.3c0 14.9-12 26.8-26.8 26.8-14.9 0-26.8-12-26.8-26.8s12-26.8 26.8-26.8 26.8 12 26.8 26.8zm76.1 27.2c-1.7-35.9-9.9-67.7-36.2-93.9-26.2-26.2-58-34.4-93.9-36.2-37-2.1-147.9-2.1-184.9 0-35.8 1.7-67.6 9.9-93.9 36.1s-34.4 58-36.2 93.9c-2.1 37-2.1 147.9 0 184.9 1.7 35.9 9.9 67.7 36.2 93.9s58 34.4 93.9 36.2c37 2.1 147.9 2.1 184.9 0 35.9-1.7 67.7-9.9 93.9-36.2 26.2-26.2 34.4-58 36.2-93.9 2.1-37 2.1-147.8 0-184.8zM398.8 388c-7.8 19.6-22.9 34.7-42.6 42.6-29.5 11.7-99.5 9-132.1 9s-102.7 2.6-132.1-9c-19.6-7.8-34.7-22.9-42.6-42.6-11.7-29.5-9-99.5-9-132.1s-2.6-102.7 9-132.1c7.8-19.6 22.9-34.7 42.6-42.6 29.5-11.7 99.5-9 132.1-9s102.7-2.6 132.1 9c19.6 7.8 34.7 22.9 42.6 42.6 11.7 29.5 9 99.5 9 132.1s2.7 102.7-9 132.1z'/%3E%3C/svg%3E");
+}
+.fa-linkedin{
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' height='1em' viewBox='0 0 448 512'%3E%3C!--! Font Awesome Free 6.4.2 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license (Commercial License) Copyright 2023 Fonticons, Inc. --%3E%3Cstyle%3Esvg%7Bfill:%23093540%7D%3C/style%3E%3Cpath d='M100.28 448H7.4V148.9h92.88zM53.79 108.1C24.09 108.1 0 83.5 0 53.8a53.79 53.79 0 0 1 107.58 0c0 29.7-24.1 54.3-53.79 54.3zM447.9 448h-92.68V302.4c0-34.7-.7-79.2-48.29-79.2-48.29 0-55.69 37.7-55.69 76.7V448h-92.78V148.9h89.08v40.8h1.3c12.4-23.5 42.69-48.3 87.88-48.3 94 0 111.28 61.9 111.28 142.3V448z'/%3E%3C/svg%3E");
+}
+.fa-linkedin.white{
+background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' height='1em' viewBox='0 0 448 512'%3E%3C!--! Font Awesome Free 6.4.2 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license (Commercial License) Copyright 2023 Fonticons, Inc. --%3E%3Cstyle%3Esvg%7Bfill:%23fff%7D%3C/style%3E%3Cpath d='M100.28 448H7.4V148.9h92.88zM53.79 108.1C24.09 108.1 0 83.5 0 53.8a53.79 53.79 0 0 1 107.58 0c0 29.7-24.1 54.3-53.79 54.3zM447.9 448h-92.68V302.4c0-34.7-.7-79.2-48.29-79.2-48.29 0-55.69 37.7-55.69 76.7V448h-92.78V148.9h89.08v40.8h1.3c12.4-23.5 42.69-48.3 87.88-48.3 94 0 111.28 61.9 111.28 142.3V448z'/%3E%3C/svg%3E");
+}
+.fa-linkedin.white:hover{
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' height='1em' viewBox='0 0 448 512'%3E%3C!--! Font Awesome Free 6.4.2 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license (Commercial License) Copyright 2023 Fonticons, Inc. --%3E%3Cstyle%3Esvg%7Bfill:%23348f96%7D%3C/style%3E%3Cpath d='M100.28 448H7.4V148.9h92.88zM53.79 108.1C24.09 108.1 0 83.5 0 53.8a53.79 53.79 0 0 1 107.58 0c0 29.7-24.1 54.3-53.79 54.3zM447.9 448h-92.68V302.4c0-34.7-.7-79.2-48.29-79.2-48.29 0-55.69 37.7-55.69 76.7V448h-92.78V148.9h89.08v40.8h1.3c12.4-23.5 42.69-48.3 87.88-48.3 94 0 111.28 61.9 111.28 142.3V448z'/%3E%3C/svg%3E");
+}
+
+.carousel-control-prev-icon {
+background-image: url("data:image/svg+xml,%3Csvg version='1.2' xmlns='http://www.w3.org/2000/svg' viewBox='0 0 132 236' width='132' height='236'%3E%3Cdefs%3E%3CclipPath clipPathUnits='userSpaceOnUse' id='cp1'%3E%3Cpath d='m-411-8734h3840v12542h-3840z'/%3E%3C/clipPath%3E%3C/defs%3E%3Cstyle%3E.a%7Bfill:none;stroke:%23359096;stroke-linecap:round;stroke-linejoin:round;stroke-width:14.4%7D%3C/style%3E%3Cg clip-path='url(%23cp1)'%3E%3Cpath class='a' d='m111.6 8.8l-102.8 125 115 94'/%3E%3C/g%3E%3C/svg%3E");
+}
+#carouselBeforeAfter .carousel-control-prev-icon {
+background-image: url("data:image/svg+xml,%3Csvg version='1.2' xmlns='http://www.w3.org/2000/svg' viewBox='0 0 132 236' width='132' height='236'%3E%3Cdefs%3E%3CclipPath clipPathUnits='userSpaceOnUse' id='cp1'%3E%3Cpath d='m-411-8734h3840v12542h-3840z'/%3E%3C/clipPath%3E%3C/defs%3E%3Cstyle%3E.a%7Bfill:none;stroke:%23103441;stroke-linecap:round;stroke-linejoin:round;stroke-width:14.4%7D%3C/style%3E%3Cg clip-path='url(%23cp1)'%3E%3Cpath class='a' d='m111.6 8.8l-102.8 125 115 94'/%3E%3C/g%3E%3C/svg%3E%0A");
+}
+.carousel-control-next-icon {
+  background-image: url("data:image/svg+xml,%3Csvg version='1.2' xmlns='http://www.w3.org/2000/svg' viewBox='0 0 123 230' width='123' height='230'%3E%3Cdefs%3E%3CclipPath clipPathUnits='userSpaceOnUse' id='cp1'%3E%3Cpath d='m-3320-8732h3840v12542h-3840z'/%3E%3C/clipPath%3E%3C/defs%3E%3Cstyle%3E.a%7Bfill:none;stroke:%23359096;stroke-linecap:round;stroke-linejoin:round;stroke-width:14%7D%3C/style%3E%3Cg clip-path='url(%23cp1)'%3E%3Cpath class='a' d='m20.7 7.1l95 121-108 94'/%3E%3C/g%3E%3C/svg%3E");
+}
+#carouselBeforeAfter .carousel-control-next-icon {
+  background-image: url("data:image/svg+xml,%3Csvg version='1.2' xmlns='http://www.w3.org/2000/svg' viewBox='0 0 123 230' width='123' height='230'%3E%3Cdefs%3E%3CclipPath clipPathUnits='userSpaceOnUse' id='cp1'%3E%3Cpath d='m-3320-8732h3840v12542h-3840z'/%3E%3C/clipPath%3E%3C/defs%3E%3Cstyle%3E.a%7Bfill:none;stroke:%23103441;stroke-linecap:round;stroke-linejoin:round;stroke-width:14%7D%3C/style%3E%3Cg clip-path='url(%23cp1)'%3E%3Cpath class='a' d='m20.7 7.1l95 121-108 94'/%3E%3C/g%3E%3C/svg%3E");
+}
+#topcontrol {
+  bottom: 30px !important;
+  right: 20px !important;
+  z-index: 6;
+  width: 35px;
+  height: 35px;
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' height='1em' viewBox='0 0 448 512'%3E%3Cstyle%3Esvg%7Bfill:%23103441%7D%3C/style%3E%3Cpath d='M201.4 137.4c12.5-12.5 32.8-12.5 45.3 0l160 160c12.5 12.5 12.5 32.8 0 45.3s-32.8 12.5-45.3 0L224 205.3 86.6 342.6c-12.5 12.5-32.8 12.5-45.3 0s-12.5-32.8 0-45.3l160-160z'/%3E%3C/svg%3E");
+  background-size: 100%;
+  background-repeat: no-repeat;
+  background-color: rgba(255, 255, 255, 0.51);
+  border-radius: 50%;
+  background-position: center;
+  border: 5px solid rgba(255, 255, 255, 0.51);
+}
+#topcontrol img{
+  visibility: hidden;
+  display: none;
+}
+
+
+
+
+
+
+
+
+
+
+
+/*Services.html page*/
+.services{}
+.services-blocks li {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  cursor: pointer;
+  width: 40%;
+  padding: 20px;
+  transition: 0.3s;
+  margin-bottom: 30px;
+  border: 1px solid transparent;
+}
+.services-blocks li a{
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+
+}
+.services-blocks li:hover {
+  border: 1px solid rgba(52, 143, 150, 0.2);
+  box-shadow: 0px 10px 20px rgba(0, 0, 0, 0.11);
+  transform: scale(1.025);
+}
+.services-blocks li img{
+  max-width: 100px;
+  margin-bottom: 10px;
+  position: relative;
+  z-index: 2;
+}
+.services-blocks li .serv-block-heading {
+  position: relative;
+  font-weight: 300;
+  font-size: 26px;
+  text-align: center;
+  padding-bottom: 10px;
+  margin-bottom: 10px;
+}
+.services-blocks li .serv-block-heading::after {
+  content: "";
+  position: absolute;
+  background-color: #348f96;
+  height: 2px;
+  width: 80px;
+  bottom: 0;
+  left: 50%;
+  margin-left: -40px;
+}
+.services-blocks li p{
+  text-align: center;
+  margin-bottom: 10px;
+}
+.services-blocks li a {
+  font-size: 22px;
+  font-weight: 700;
+  transition: 0.3s;
+}
+.services-blocks li a.learn-more {
+  text-transform: uppercase;
+}
+.services-blocks li a:hover{
+  color: #348f96;
+}
+.sb-img {
+  position: relative;
+  width: 90px;
+  height: 90px;
+  margin-bottom: 20px;
+  display: block;
+  transition: 0.3s;
+}
+.sb-img::after {
+  content: "";
+  position: absolute;
+  top: 5px;
+  left: 5px;
+  right: 0;
+  width: 90%;
+  height: 90%;
+  border-radius: 15px;
+  transition: 0.3s;
+  -webkit-transform: rotate(45deg);
+  transform: rotate(45deg);
+  background-color: rgba(52, 143, 150, 0.33);
+}
+.services-blocks li:hover .sb-img::after{
+  background-color: rgba(52, 143, 150, 0.8);
+}
+.we-also-offer{}
+.we-also-offer li {
+  margin-bottom: 15px;
+  font-size: 25px;
+  font-weight: 300;
+}
+.we-also-offer-icon{
+  max-width: 250px;
+}
+.btn-line1 {
+  display: block;
+  margin-bottom: 30px;
+  width: 250px;
+  text-align: center;
+}
+.promo-area p{
+  font-size: 20px;
+}
+.services .section-top {
+  padding: 25px 0px 0;
+}
+
+
+
+
+
+
+
+
+
+/*Homepage CSS*/
+.w-70 {
+  max-width: 750px;
+  margin-left: auto;
+  margin-right: auto;
+}
+.services-blocks2{
+  margin-top: 30px;
+}
+.services-blocks2 li{
+  width: 30%;
+  padding: 0;
+}
+.services-blocks2 li a {
+  padding: 20px;
+  width: 100%;
+  height: 100%;
+}
+.services-blocks li h3{
+  text-align: center;
+  font-weight: 300;
+  font-size: 28px;
+}
+.services-blocks2 li:nth-child(1) h3, .services-blocks2 li:nth-child(2) h3, .services-blocks2 li:nth-child(3) h3{
+  font-weight: 400;
+}
+.bg-tick{}
+.bg-tick li {
+  font-size: 20px;
+  padding-left: 50px;
+  background-image: url(../images/tick.svg);
+  background-repeat: no-repeat;
+  background-size: 30px;
+  background-position: left center;
+  margin-bottom: 25px;
+}
+.before-after{}
+.before-after-carousel{}
+.before-after-desc {
+  display: flex;
+  justify-content: space-between;
+}
+.before-after-desc-block {
+  width: 49%;
+  background-color: #fff;
+  padding: 20px;
+  border-radius: 10px;
+  border: 1px solid #9d9d9d;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
+.before-after-desc-block img{}
+.before-after-desc-block p{}
+#carouselBeforeAfter.carousel {
+  padding-bottom: 0;
+}
+#carouselBeforeAfter .carousel-indicators {
+  bottom: -70px;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+/*Responsive CSS*/
+@media (max-width:1199px){
+.actions {
+  max-width: 100%;
+}
+.banner-desc h1 {
+  font-size: 45px;
+  padding: 30px 0;
+  line-height: 50px;
+}
+.bg-tringle img.bg-img {
+  bottom: 0;
+  top: 0;
+  height: 100%;
+}
+.banner {
+  min-height: 400px;
+}
+
+
+
+}
+
+
+
+@media (max-width:991px){
+.one-point-contact {
+  max-width: 100%;
+}
+.services-desc {
+  margin-top: 30px;
+}
+.navbar-collapse {
+  position: absolute;
+  background: #fff;
+  top: 65px;
+  width: 200px;
+  right: 50%;
+  text-align: center;
+  z-index: 10;
+  margin-right: -50px;
+  padding-bottom: 15px;
+}
+.navbar-toggler {
+  transition: 0.5s;
+  right: 18px;
+  position: absolute;
+  top: 13px;
+  transition: 0.5s;
+  outline: none !important;
+  box-shadow: none !important;
+  border: 1px solid #103441;
+}
+.navbar-toggler-icon{
+  transition: 0.5s;
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' height='1em' viewBox='0 0 448 512'%3E%3Cstyle%3Esvg%7Bfill:%23103441%7D%3C/style%3E%3Cpath d='M0 96C0 78.3 14.3 64 32 64H416c17.7 0 32 14.3 32 32s-14.3 32-32 32H32C14.3 128 0 113.7 0 96zM0 256c0-17.7 14.3-32 32-32H416c17.7 0 32 14.3 32 32s-14.3 32-32 32H32c-17.7 0-32-14.3-32-32zM448 416c0 17.7-14.3 32-32 32H32c-17.7 0-32-14.3-32-32s14.3-32 32-32H416c17.7 0 32 14.3 32 32z'/%3E%3C/svg%3E");
+  background-repeat: no-repeat;
+  background-size: contain;
+  background-position: center;
+}
+.navbar-toggler[aria-expanded="true"] .navbar-toggler-icon {
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' height='1em' viewBox='0 0 384 512'%3E%3Cstyle%3Esvg%7Bfill:%23103441%7D%3C/style%3E%3Cpath d='M342.6 150.6c12.5-12.5 12.5-32.8 0-45.3s-32.8-12.5-45.3 0L192 210.7 86.6 105.4c-12.5-12.5-32.8-12.5-45.3 0s-12.5 32.8 0 45.3L146.7 256 41.4 361.4c-12.5 12.5-12.5 32.8 0 45.3s32.8 12.5 45.3 0L192 301.3 297.4 406.6c12.5 12.5 32.8 12.5 45.3 0s12.5-32.8 0-45.3L237.3 256 342.6 150.6z'/%3E%3C/svg%3E");
+}
+.carousel-inner {
+  width: 100%;
+}
+.carousel-control-next, .carousel-control-prev {
+  display: none;
+}
+.header.sticky .navbar-toggler {
+  top: 0px;
+  padding: 3px;
+  right: 82px;
+}
+.header.sticky .navbar-collapse {
+  top: 50px;
+}
+.header.sticky .navbar-toggler-icon{
+  width: 25px;
+  height: 25px;
+}
+.banner-desc h1 {
+  font-size: 30px;
+  max-width: 70%;
+  padding-right: 10px;
+  line-height: 32px;
+}
+.banner {
+  min-height: auto;
+  height: auto;
+}
+.services-blocks li {
+  width: 48%;
+  padding: 15px;
+  margin-bottom: 15px;
+}
+.services-desc.mtMinus {
+  margin-top: 25px;
+}
+
+
+}
+
+
+@media (max-width:767px){
+.banner-top img.magic-logo {
+  max-width: 70px;
+  padding-top: 10px;
+  z-index: 2;
+  margin-right: 6px;
+}
+.navbar-collapse {
+  margin-right: 0;
+}
+.navbar-toggler {
+  right: 65px;
+}
+.section-heading {
+  font-size: 25px;
+  padding-left: 15px;
+  padding-right: 15px;
+}
+.one-point-contact ul {
+  grid-template-columns: auto;
+}
+.one-point-contact li:nth-child(2n) {
+  margin-left: 0;
+}
+.one-point-contact li {
+  font-size: 18px;
+  padding-left: 40px;
+  background-size: 25px;
+  margin-bottom: 16px;
+}
+.services {
+  padding-bottom: 0;
+}
+.contact form {
+  max-width: 100%;
+}
+.footer-desc{
+  align-items: center;
+}
+.call-us {
+  text-align: center;
+  order: 3;
+}
+.call-us p {
+  text-align: center;
+}
+.social-links {
+  order: 2;
+  margin: 15px auto;
+}
+.footer-logo {
+  order: 1;
+}
+.services-blocks li {
+  width: 96%;
+  margin-left: auto;
+  margin-right: auto;
+}
+.we-also-offer li {
+  margin-bottom: 10px;
+  font-size: 20px;
+  font-weight: 400;
+}
+.services-blocks li .serv-block-heading {
+  font-weight: 400;
+  font-size: 22px;
+}
+.services-blocks li a {
+  font-size: 18px;
+}
+.services-blocks2 li {
+  padding: 0;
+}
+.services-blocks2 li a {
+  padding: 15px;
+}
+.promo-area p {
+  font-size: 16px;
+}
+.btn1 {
+  font-size: 16px;
+  margin-left: auto;
+  margin-right: auto;
+  margin-bottom: 20px;
+  width: 100%;
+}
+.call-us h3 {
+  margin-bottom: 10px;
+}
+.services-blocks li h3 {
+  font-size: 20px;
+}
+
+
+}
+
+
+
+@media (max-width:576px){
+.services .section-top {
+  background-color: #348f96;
+  padding: 25px 0 0;
+}
+.bg-tringle{
+  min-height: 150px;
+}
+.sub-heading {
+  padding-bottom: 25px;
+  font-size: 18px !important;
+}
+body{
+  font-size: 16px;
+}
+img.tick {
+  max-width: 40px;
+}
+.point-inspections .bg-tringle {
+  background-color: #fff;
+  padding-bottom: 10px;
+}
+.point-inspections-desc {
+  max-width: 100%;
+  padding: 0 0 10px;
+  font-size: 18px;
+}
+.actions {
+  margin: 20px auto 10px;
+}
+.actions .btn1 {
+  width: 100%;
+  margin-bottom: 20px;
+}
+p.testimonials-text {
+  font-size: 16px;
+}
+#topcontrol {
+  width: 25px;
+  height: 25px;
+}
+.carousel-indicators [data-bs-target] {
+  width: 10px;
+  height: 10px;
+}
+.homepage .banner {
+  background-image: url(../images/homepage-banner-mobile.jpg) !important;
+}
+.service-page .banner{
+  background-image: url(../images/banner-services-mobile.jpg) !important;
+}
+.serviceDetail-page .banner{
+  background-image: url(../images/banner-mobile.jpg) !important;
+}
+.homepage .services .section-top{
+  background-color: transparent;
+}
+.point-inspections {
+  padding: 0 0 30px 0;
+}
+.bg-logo {
+  width: 100px;
+}
+
+
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
